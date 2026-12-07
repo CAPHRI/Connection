@@ -46,6 +46,7 @@ public class BNClassifier extends WekaClassifier {
             K2 k2 = new K2();
             k2.setInitAsNaiveBayes(initNaive);
             k2.setMaxNrOfParents(parents);
+            k2.setRandomOrder(true);
 
             network.setSearchAlgorithm(k2);
             network.setEstimator(new ExpectationMaximization());
