@@ -5,6 +5,7 @@ import bayes.Node;
 import bayes.util.BifMapper;
 import weka.WekaClassifier;
 import weka.classifiers.bayes.BayesNet;
+import weka.classifiers.bayes.net.estimate.BayesNetEstimator;
 import weka.classifiers.bayes.net.search.fixed.FromFile;
 import weka.classifiers.bayes.net.search.local.K2;
 
@@ -47,6 +48,7 @@ public class BNClassifier extends WekaClassifier {
             k2.setMaxNrOfParents(parents);
 
             network.setSearchAlgorithm(k2);
+            network.setEstimator(new ExpectationMaximization());
         } else {
             String temp = "temp.xml";
             printString(BifMapper.toBIF(nodes), temp);

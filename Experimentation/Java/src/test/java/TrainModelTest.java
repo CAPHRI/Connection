@@ -20,17 +20,17 @@ class TrainModelTest {
 
         Map<String, List<String>> selectedNodes = new HashMap<>();
         selectedNodes.put("Baseline", generateManuscriptModelBaseline());
-//        List<String> withDensity = generateManuscriptModelBaseline();
-//        withDensity.add("density");
-//        selectedNodes.put("BaselineWithDensity", withDensity);
-//        selectedNodes.put("BeperktNetwerk", generateManuscriptModelBeperktNetwerk());
-//        selectedNodes.put("GeenAandoeningen", generateManuscriptModelGeenAandoeningen());
-//        selectedNodes.put("NoCaregivers", generateManuscriptModelNoCaregivers());
-//        selectedNodes.put("NoDemographics", generateManuscriptModelNoDemographics());
-//        selectedNodes.put("NoLBM", generateManuscriptModelNoLBM());
-//        List<String> noDemoNoLBM = generateManuscriptModelNoDemographics();
-//        noDemoNoLBM.remove("lbm");
-//        selectedNodes.put("NoDemoNoLBM", noDemoNoLBM);
+        List<String> withDensity = generateManuscriptModelBaseline();
+        withDensity.add("density");
+        selectedNodes.put("BaselineWithDensity", withDensity);
+        selectedNodes.put("BeperktNetwerk", generateManuscriptModelBeperktNetwerk());
+        selectedNodes.put("GeenAandoeningen", generateManuscriptModelGeenAandoeningen());
+        selectedNodes.put("NoCaregivers", generateManuscriptModelNoCaregivers());
+        selectedNodes.put("NoDemographics", generateManuscriptModelNoDemographics());
+        selectedNodes.put("NoLBM", generateManuscriptModelNoLBM());
+        List<String> noDemoNoLBM = generateManuscriptModelNoDemographics();
+        noDemoNoLBM.remove("lbm");
+        selectedNodes.put("NoDemoNoLBM", noDemoNoLBM);
 
         boolean applyfeatureselection = false;
         for (String k : selectedNodes.keySet()) {
